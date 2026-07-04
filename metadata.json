@@ -1,0 +1,6 @@
+{
+  "name": "MindSync Tracker",
+  "description": "MindSync is a productivity SaaS-style UI designed for students to track study habits, mood, focus, and prevent burnout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
